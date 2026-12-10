@@ -1,0 +1,214 @@
+:root{
+    --morado: #2a0a4a;
+    --morado-claro: #4b1d7a;
+    --negro: #0a0a0a;
+    --dorado: #d4af37;
+    --dorado-claro: #f0cf65;
+    --texto: #f5eefc;
+    --texto-suave: #c9b8de;
+    --aprobado: #8dffb8;
+    --rechazado: #ff9e9e;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, var(--negro), var(--morado));
+    color: var(--texto);
+    min-height: 100vh;
+}
+
+/* LOGIN */
+.contenedor{
+    width: 360px;
+    margin: 100px auto;
+    padding: 30px;
+    background: var(--negro);
+    border: 2px solid var(--dorado);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contenedor h1{
+    color: var(--dorado);
+    margin-bottom: 10px;
+}
+
+.contenedor h2{
+    color: var(--texto);
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    background: var(--morado);
+    color: var(--texto);
+    border: 1px solid var(--dorado);
+    border-radius: 6px;
+}
+
+input::placeholder{
+    color: var(--texto-suave);
+}
+
+input:focus{
+    outline: 2px solid var(--dorado-claro);
+}
+
+button{
+    padding: 10px 20px;
+    margin-top: 10px;
+    background: var(--dorado);
+    color: var(--negro);
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: var(--dorado-claro);
+}
+
+#mensaje{
+    margin-top: 12px;
+    color: var(--rechazado);
+    font-weight: bold;
+}
+
+/* NAVEGADOR */
+.navegador{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 25px;
+    background: var(--negro);
+    border-bottom: 2px solid var(--dorado);
+}
+
+.marca{
+    margin-right: auto;
+    color: var(--dorado);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navegador .pestana{
+    margin-top: 0;
+    background: var(--morado-claro);
+    color: var(--texto);
+}
+
+.navegador .pestana:hover{
+    background: var(--morado);
+}
+
+.navegador .pestana.activa{
+    background: var(--dorado);
+    color: var(--negro);
+}
+
+/* CONTENIDO */
+.contenido{
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.panel h2{
+    color: var(--dorado);
+    margin-bottom: 20px;
+}
+
+.oculto{
+    display: none;
+}
+
+.tarjeta{
+    background: var(--negro);
+    border-left: 4px solid var(--dorado);
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 18px;
+}
+
+.tarjeta h3{
+    color: var(--dorado-claro);
+    margin-bottom: 8px;
+}
+
+.tarjeta p{
+    line-height: 1.5;
+    color: var(--texto);
+}
+
+label{
+    display: block;
+    margin-top: 12px;
+    color: var(--dorado-claro);
+}
+
+.botones{
+    display: flex;
+    gap: 10px;
+}
+
+#resultado{
+    margin: 15px 0;
+    padding: 10px;
+    font-weight: bold;
+}
+
+#resultado.aprobado{
+    color: var(--aprobado);
+    background: var(--negro);
+    border: 1px solid var(--aprobado);
+    border-radius: 6px;
+}
+
+#resultado.rechazado{
+    color: var(--rechazado);
+    background: var(--negro);
+    border: 1px solid var(--rechazado);
+    border-radius: 6px;
+}
+
+/* TABLA */
+table{
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: var(--negro);
+}
+
+th{
+    background: var(--dorado);
+    color: var(--negro);
+    padding: 10px;
+}
+
+td{
+    padding: 10px;
+    color: var(--texto);
+    border-bottom: 1px solid var(--morado-claro);
+    text-align: center;
+}
+
+/* FILAS DE CLIENTES SEGUN EL ESTADO DEL PRESTAMO */
+.fila-aprobada td{
+    background: rgba(141, 255, 184, 0.12);
+    color: var(--aprobado);
+}
+
+.fila-rechazada td{
+    background: rgba(255, 158, 158, 0.12);
+    color: var(--rechazado);
+}

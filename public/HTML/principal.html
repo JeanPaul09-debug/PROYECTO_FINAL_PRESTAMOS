@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRESTAMOSJP</title>
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+
+<body>
+    <nav class="navegador">
+        <span class="marca">PRESTAMOSJP</span>
+        <button id="tabQuienes" class="pestana activa" onclick="mostrarPestana('quienes')">QUIENES SOMOS</button>
+        <button id="tabRegistro" class="pestana" onclick="mostrarPestana('registro')">SOLICITUD DE PRESTAMO</button>
+        <button id="tabCerrar" class="pestana" onclick="cerrarSesion()">CERRAR SESION</button>
+    </nav>
+
+    <main class="contenido">
+
+        <!-- PRIMERA PESTAÑA -->
+        <section id="quienes" class="panel">
+            <h2>QUIENES SOMOS</h2>
+
+            <div class="tarjeta">
+                <h3>MISION</h3>
+                <p>
+                    Brindar prestamos de dinero de forma rapida, clara y segura a personas en toda Colombia,
+                    sin necesidad de acudir a una sucursal fisica, evaluando cada solicitud con base en los
+                    ingresos reales del cliente.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>VISION</h3>
+                <p>
+                    Ser en los proximos 5 años la empresa de prestamos digitales mas confiable del pais,
+                    reconocida por la transparencia de sus procesos y por el acompañamiento a cada cliente.
+                </p>
+            </div>
+
+            <button id="btnVideo" onclick="abrirVideo()">VER VIDEO CORPORATIVO</button>
+        </section>
+
+        <!-- SEGUNDA PESTAÑA -->
+        <section id="registro" class="panel oculto">
+            <h2>SOLICITUD DE PRESTAMO</h2>
+
+            <label for="nombre">Primer nombre</label>
+            <input type="text" id="nombre" placeholder="Primer nombre">
+
+            <label for="fecha">Fecha de nacimiento</label>
+            <input type="date" id="fecha">
+
+            <label for="profesion">Profesion</label>
+            <input type="text" id="profesion" placeholder="Profesion">
+
+            <label for="salario1">Ultimos 3 salarios (en pesos colombianos)</label>
+            <input type="number" id="salario1" placeholder="Salario 1" inputmode="numeric">
+            <input type="number" id="salario2" placeholder="Salario 2" inputmode="numeric">
+            <input type="number" id="salario3" placeholder="Salario 3" inputmode="numeric">
+
+            <div class="botones">
+                <button id="btnCalcular" onclick="calcularPromedio()">CALCULAR</button>
+                <button id="btnGuardar" onclick="guardarCliente()">GUARDAR</button>
+            </div>
+
+            <p id="resultado"></p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>NOMBRE</th>
+                        <th>FECHA DE NACIMIENTO</th>
+                        <th>PROFESION</th>
+                        <th>PROMEDIO</th>
+                        <th>ESTADO</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla"></tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>
