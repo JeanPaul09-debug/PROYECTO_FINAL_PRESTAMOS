@@ -5,7 +5,7 @@ let profesiones = [];
 let promedios = [];
 
 // PROMEDIO MINIMO PARA APROBAR EL PRESTAMO
-const MINIMO_APROBADO = 3000000;
+const MINIMO_APROBADO = 2990000;
 
 // VALOR MINIMO
 const SALARIO_MINIMO = 50;
