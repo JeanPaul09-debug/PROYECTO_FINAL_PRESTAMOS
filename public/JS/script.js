@@ -12,7 +12,7 @@ const SALARIO_MINIMO = 50;
 
 // LIMITES DE EDAD
 const EDAD_MINIMA = 18;
-const EDAD_MAXIMA = 88;
+const EDAD_MAXIMA = 90;
 
 // VIDEO CORPORATIVO 
 const URL_VIDEO = "https://www.youtube.com/watch?v=ot003Sku_RU";
